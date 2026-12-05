@@ -1,0 +1,19 @@
+YIGIT TEKNIK - ORTAK ADMIN GIRISI VE GORUNTULENME GRAFIGI
+
+Bu surum Netlify Functions ve Netlify Blobs kullanir. Sadece HTML dosyalarini
+Netlify Drop'a suruklemek fonksiyonlari her kurulumda yayinlamaz. Netlify'da
+GitHub ile bagli bir proje olarak deploy edin veya Netlify CLI ile yayinlayin.
+
+Bir kez yapilacak Netlify ayari:
+1. Netlify proje ayarlarinda Environment variables bolumunu acin.
+2. ADMIN_PASSWORD adinda bir degisken ekleyip ekipce kullanacaginiz guclu
+   yonetici sifresini deger olarak girin. Sifreyi bu dosyaya yazmayin.
+3. Siteyi yeniden deploy edin. Arkadasiniz da ayni sifreyle giris yapar.
+
+Goruntulenme sayaci bu fonksiyon deploy edildikten sonra kayit tutmaya baslar;
+onceki gunlere ait sayilari geriye donuk olusturamaz. Veriler kisi/IP bilgisi
+olmadan gunluk toplam sayi olarak tutulur.
+
+Bu ayar baglanana kadar yerel onizlemede admin girisi ve grafik sunucuya
+baglanamaz. Mevcut icerik ekleme alanlari tarayici depolamasini kullanir;
+ortak icerik senkronizasyonu ayri bir bulut-kayit API'si gerektirir.
